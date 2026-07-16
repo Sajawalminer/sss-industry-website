@@ -7,7 +7,7 @@ import react from "@vitejs/plugin-react";
 // you can leave base as '/' (see comment below).
 export default defineConfig({
   plugins: [react()],
-  base: "/sss-industry-website/",
+  base: "/",
   // If deploying to Vercel or Netlify instead of GitHub Pages, use:
   // base: "/",
 });
